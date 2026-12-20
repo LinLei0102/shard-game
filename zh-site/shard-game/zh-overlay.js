@@ -707,16 +707,30 @@
       if (!inner) continue;
       let field = inner.querySelector(":scope > .zh-lang-field");
       if (!field) {
-        // 找到数据弹窗里的 Settings / 设置 区块
+        // 本地 localhost 下，数据弹窗保留原版 Dev 用的 Settings / 设置 区块，语言入口跟随其后
         const fields = Array.from(inner.querySelectorAll(":scope > .modal-field"));
         const target = fields.find((f) => {
           if (f.classList.contains("zh-lang-field")) return false;
           const directLabel = Array.from(f.children).find((c) => c.classList && c.classList.contains("text--label"));
           return directLabel && /^(settings|设置)$/i.test(directLabel.textContent.trim());
         });
-        if (!target) continue;
-        field = makeLangField();
-        target.insertAdjacentElement("afterend", field);
+        if (target) {
+          field = makeLangField();
+          target.insertAdjacentElement("afterend", field);
+        } else {
+          // 线上（非 localhost）原版 isLocalhost 会隐藏 Settings / Currency / Debug 区块，
+          // 此时把语言入口追加到数据弹窗内容底部（仍是游戏的设置弹窗内，不添加悬浮按钮）
+          const title = modal.querySelector(".modal-title-row h2");
+          const titleText = title ? title.textContent.trim() : "";
+          const isDataModal =
+            fields.length > 0 &&
+            (/^(Ðata|数据)$/i.test(titleText) ||
+              inner.textContent.includes("删除当前模拟器") ||
+              inner.textContent.includes("Delete current simulator"));
+          if (!isDataModal) continue;
+          field = makeLangField();
+          inner.appendChild(field);
+        }
       }
       for (const btn of field.querySelectorAll(".zh-lang-btn")) {
         const active = btn.getAttribute("data-zh-lang") === state.lang;

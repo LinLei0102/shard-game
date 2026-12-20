@@ -46,7 +46,9 @@ bash tools/deploy-pages.sh
 
 默认中文。入口**只放在游戏设置面板内**：
 
-> 模拟器页面 → 底部「数据」（`Ðata`）→ 向下滚动到「设置」→「界面语言 / Language」→ 点击「简体中文」或「English」。
+> 模拟器页面 → 底部「数据」（`Ðata`）→ 滚动到底部找到「界面语言 / Language」→ 点击「简体中文」或「English」。
+>
+> 本地 localhost 下该行位于原版 Dev 用的「设置」区块之后；线上版（非 localhost）原版会隐藏 `Settings / Currency / Debug` 区块，覆盖层会把语言行自动放到数据弹窗内容底部，仍是同一个游戏弹窗内。
 
 - 选择写入 `localStorage["shard_ui_language"]`，首页、模拟器、两个沙盒、组件库全部跟随。
 - 切回 English 会逐节点还原英文原文，不刷新页面、不丢失当前游戏状态。
