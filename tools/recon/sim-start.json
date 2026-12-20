@@ -1,0 +1,37 @@
+{
+  "texts": [
+    "home",
+    "§0.00",
+    "/",
+    "§5,000",
+    "Shard",
+    "[",
+    "1",
+    "]",
+    "Ship",
+    "[",
+    "2",
+    "]",
+    "Outpost",
+    "[",
+    "3",
+    "]",
+    "BOOST",
+    "[B]"
+  ],
+  "buttons": [
+    "home",
+    "Shard[1]",
+    "Ship[2]",
+    "Outpost[3]",
+    "BOOST [B]"
+  ],
+  "ls": {
+    "shard_calibration": "{\"ShardWidth\":[0,0,0,0,0,0,0,0,0,0,0],\"ShardHeight\":[0,0,0,0,0,0,0,0,0,0,0],\"ShardDensity\":[0,0,0,0,0,0,0,0,0,0,0]}",
+    "shard_currency": "{\"shard\":0,\"sparkle\":0,\"bonk\":0}",
+    "shard_session": "{\"timestamp\":1797752597921}",
+    "shard_simulator": "{\"active\":{\"size\":5000,\"startedAt\":1797752597921},\"finished\":[]}",
+    "shard_settings": "{\"showResetButton\":false,\"selectedEntityPanel\":\"Shard\",\"selectedShardIndex\":0,\"selectedShipIndex\":0,\"selectedOutpostIndex\":0}",
+    "shard_upgrades": "{\"globals\":{\"autoKick\":{\"unlocked\":0,\"active\":0},\"autoCollect\":{\"unlocked\":0,\"active\":0}},\"growthPlatforms\":[{\"shardWidth\":{\"unlocked\":0,\"active\":0},\"shardHeight\":{\"unlocked\":0,\"active\":0},\"shardGrowthRate\":{\"unlocked\":0,\"active\":0},\"shardDensity\":{\"unlocked\":0,\"active\":0}}],\"ships\":[{\"grabberSpeed\""
+  }
+}

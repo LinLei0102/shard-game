@@ -1,0 +1,15 @@
+Density
+Even
+Fixed
+Golden
+Lanes Blur
+Lanes Count
+Lanes Strength
+Lanes Wiggle
+Random
+Ribbon Twist
+Ribbon Wave
+Ripple Amplitude (1 - cal)
+Ripple Angle
+Ripple Bumps
+Ripple Jitter

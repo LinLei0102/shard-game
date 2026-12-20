@@ -1,0 +1,112 @@
+<body>
+  <canvas id="game" data-engine="three.js r160" width="1280" height="800" style="width: 1280px; height: 800px; touch-action: none;"></canvas>
+  <div id="seed-info">
+    <div id="seed-value">Seed: 1 (G to generate)</div>
+    <a id="seed-link" href="http://127.0.0.1:8123/shard-game/moon-sandbox/?seed=1" target="_blank" rel="noopener">Open seed in new tab</a>
+  </div>
+
+
+
+  <a href="/shard-game/" class="home-link">home</a>
+
+
+<div id="properties-panel" class="properties-panel"><div class="panel-header">
+    <h3>Moon Properties</h3>
+    <button class="toggle-btn">▶</button>
+  </div><div class="panel-content" style="display: none;"><div class="property-control">
+      <label for="showDebugOverlay">Debug Overlay</label>
+      <div class="slider-container">
+        <input type="range" id="showDebugOverlay" min="0" max="1" value="1" step="1" data-prop-name="showDebugOverlay">
+        <span class="value-display" id="showDebugOverlay-value">1.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="steepness">Steepness</label>
+      <div class="slider-container">
+        <input type="range" id="steepness" min="0" max="6" value="1" step="1" data-prop-name="steepness">
+        <span class="value-display" id="steepness-value">1.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="complexity">Complexity</label>
+      <div class="slider-container">
+        <input type="range" id="complexity" min="0" max="6" value="3" step="1" data-prop-name="complexity">
+        <span class="value-display" id="complexity-value">4.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="octaves">Octaves</label>
+      <div class="slider-container">
+        <input type="range" id="octaves" min="0" max="8" value="1" step="1" data-prop-name="octaves">
+        <span class="value-display" id="octaves-value">1.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="persistence">Persistence</label>
+      <div class="slider-container">
+        <input type="range" id="persistence" min="0" max="8" value="3" step="1" data-prop-name="persistence">
+        <span class="value-display" id="persistence-value">0.5</span>
+      </div>
+    </div><div class="property-control">
+      <label for="lacunarity">Lacunarity</label>
+      <div class="slider-container">
+        <input type="range" id="lacunarity" min="0" max="5" value="2" step="1" data-prop-name="lacunarity">
+        <span class="value-display" id="lacunarity-value">2.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="craterCount">Crater Count</label>
+      <div class="slider-container">
+        <input type="range" id="craterCount" min="0" max="5" value="2" step="1" data-prop-name="craterCount">
+        <span class="value-display" id="craterCount-value">8.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="craterDepth">Crater Depth</label>
+      <div class="slider-container">
+        <input type="range" id="craterDepth" min="0" max="6" value="4" step="1" data-prop-name="craterDepth">
+        <span class="value-display" id="craterDepth-value">8.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="rockCount">Rock Count</label>
+      <div class="slider-container">
+        <input type="range" id="rockCount" min="0" max="7" value="3" step="1" data-prop-name="rockCount">
+        <span class="value-display" id="rockCount-value">16.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="elevationDisplacement">Elevation Displacement</label>
+      <div class="slider-container">
+        <input type="range" id="elevationDisplacement" min="0" max="6" value="3" step="1" data-prop-name="elevationDisplacement">
+        <span class="value-display" id="elevationDisplacement-value">4.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="blackness">Blackness</label>
+      <div class="slider-container">
+        <input type="range" id="blackness" min="0" max="5" value="0" step="1" data-prop-name="blackness">
+        <span class="value-display" id="blackness-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="lowThreshold">Low Threshold</label>
+      <div class="slider-container">
+        <input type="range" id="lowThreshold" min="0" max="10" value="0" step="1" data-prop-name="lowThreshold">
+        <span class="value-display" id="lowThreshold-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="highThreshold">High Threshold</label>
+      <div class="slider-container">
+        <input type="range" id="highThreshold" min="0" max="10" value="10" step="1" data-prop-name="highThreshold">
+        <span class="value-display" id="highThreshold-value">1.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="smoothness">Smoothness</label>
+      <div class="slider-container">
+        <input type="range" id="smoothness" min="0" max="10" value="10" step="1" data-prop-name="smoothness">
+        <span class="value-display" id="smoothness-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="elevationDepth">Elevation Depth</label>
+      <div class="slider-container">
+        <input type="range" id="elevationDepth" min="0" max="7" value="3" step="1" data-prop-name="elevationDepth">
+        <span class="value-display" id="elevationDepth-value">4.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="elevationHeight">Elevation Height</label>
+      <div class="slider-container">
+        <input type="range" id="elevationHeight" min="0" max="7" value="3" step="1" data-prop-name="elevationHeight">
+        <span class="value-display" id="elevationHeight-value">4.0</span>
+      </div>
+    </div></div></div></body>

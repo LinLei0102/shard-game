@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const EXE='C:/Users/Administrator/AppData/Local/ms-playwright/chromium-1255/chrome-win64/chrome.exe';
+const BASE='http://127.0.0.1:8124/shard-game';
+fs.mkdirSync('verify',{recursive:true});
+const browser=await chromium.launch({headless:true,executablePath:EXE});
+const ctx=await browser.newContext({viewport:{width:1280,height:800}});
+const p=await ctx.newPage(); p.setDefaultTimeout(6000);
+p.on('pageerror',e=>console.log('PAGEERROR',e.message));
+p.on('console',m=>{ if(m.type()==='error') console.log('CONSOLEERR',m.text().slice(0,300)); });
+await p.goto(BASE+'/',{waitUntil:'load'}); await p.waitForTimeout(900);
+console.log('title:',await p.title(),'lang:',await p.evaluate(()=>document.documentElement.lang));
+console.log('H1:',await p.locator('h1').first().innerText());
+await p.screenshot({path:'verify/quick-home.png',fullPage:true});
+const texts=await p.evaluate(()=>{const o=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const t=n.nodeValue.replace(/\s+/g,' ').trim();if(t)o.push(t)}return o});
+console.log(texts.join(' | ').slice(0,1800));
+await browser.close();

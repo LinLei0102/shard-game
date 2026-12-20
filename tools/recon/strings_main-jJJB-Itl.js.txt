@@ -1,0 +1,65 @@
+ Simulator
+ in 
+ to unlock.
+A neighbourhood of Moons with nearby players.
+Adding Mutliple Ships and Grabbers to up the overall collection rate.
+Besides general tweaks and bug fixes, the main dev focuses are:
+Build mega-projects to help your prevailing.
+Building or Fighting
+Clear all local data
+Coming Soon
+Completed Simulators
+Complexity / Branch upgrades.
+Components
+Contact
+Continue 
+Dev Focus
+Dev Stuff
+Different shard shapes and colors have different uses.
+Finish Simulator 
+Fixing the ship path height around the moon.
+Grow Shards and Collect Money.
+Hijack other mega-projects and moons to suit your needs.
+If I get enough interest, I'll start a Discord.
+If you like the game, send me a quick email.
+Investigate
+Larger outposts with multiple ships.
+Locked
+Lots of upgrades are planned for Shard growth and Collection.
+Make components from shards and branches.
+Moon Sandbox
+Moon critters will eat your shards. Fight them off with different critters.
+Moonbase
+Moons have limited shard material, buy new ones when they run out.
+Outpost filling / collection upgrades.
+Play around with the settings to find your favourites.
+Prevailing
+Prototype
+Question for Players
+Random Tweaks and Additions
+Roadmap
+Sandboxes
+Shape Sandbox
+Shard decay: too many loose shards start to act weird.
+Shards
+Shards and Moons can get pretty crazy.
+Share Game
+Ship weight limit upgrades.
+Simulator
+Simulator 
+Smarter Ship shard selection and pathmaking.
+Sparkle and Bonk Currency. Need to decide how they are spent.
+Start New Simulator
+Sub-moons for your moons. They help with the prevailing (below)
+The essence of nearby shards floats all around you.
+The prevailing can help or hinder your shard's growth.
+They could be used as Shard bonuses, either with an upgrade purchase or just by having them.
+This will clear the current simulator
+Upgrade Engine
+What should the Sparkle and Bonk currency do?
+When you've mastered the simulator, we'll let you take a crack at a real moon.
+Work together with your neighbours. Or not.
+Your previous simulator run will be used to automate Moons
+home-panel home-panel--share
+remote QR code
+simulator-card simulator-card--locked

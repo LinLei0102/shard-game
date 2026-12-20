@@ -1,0 +1,117 @@
+{
+  "info": {
+    "url": "http://127.0.0.1:8123/shard-game/",
+    "title": "Shards",
+    "lang": "en",
+    "texts": [
+      "Shards",
+      "Simulator",
+      "Grow Shards and Collect Money.",
+      "Simulator",
+      "§5,000",
+      "Start New Simulator",
+      "Simulator",
+      "§50,000",
+      "Finish Simulator",
+      "§5,000",
+      "to unlock.",
+      "Locked",
+      "Simulator",
+      "§500,000",
+      "Finish Simulator",
+      "§50,000",
+      "to unlock.",
+      "Locked",
+      "Moonbase",
+      "Coming Soon",
+      "When you've mastered the simulator, we'll let you take a crack at a real moon.",
+      "Your previous simulator run will be used to automate Moons",
+      "Investigate",
+      "Share Game",
+      "Contact",
+      "If you like the game, send me a quick email.",
+      "chriskingwebdev@gmail.com",
+      "If I get enough interest, I'll start a Discord.",
+      "Sandboxes",
+      "Shards and Moons can get pretty crazy.",
+      "Play around with the settings to find your favourites.",
+      "Shape Sandbox",
+      "Moon Sandbox",
+      "Roadmap",
+      "+",
+      "Dev Stuff",
+      "Components",
+      "Prototype",
+      "Clear all local data"
+    ],
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "text": "Start New Simulator",
+        "id": "",
+        "cls": "button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Locked",
+        "id": "",
+        "cls": "button button--disabled"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Locked",
+        "id": "",
+        "cls": "button button--disabled"
+      },
+      {
+        "tag": "A",
+        "text": "Investigate",
+        "id": "",
+        "cls": "button button--xl button--thick"
+      },
+      {
+        "tag": "A",
+        "text": "chriskingwebdev@gmail.com",
+        "id": "",
+        "cls": "text-link"
+      },
+      {
+        "tag": "A",
+        "text": "Shape Sandbox",
+        "id": "",
+        "cls": "button button--xl button--thick"
+      },
+      {
+        "tag": "A",
+        "text": "Moon Sandbox",
+        "id": "",
+        "cls": "button button--xl button--thick"
+      },
+      {
+        "tag": "A",
+        "text": "Components",
+        "id": "",
+        "cls": "button button--xl button--thick"
+      },
+      {
+        "tag": "A",
+        "text": "Prototype",
+        "id": "",
+        "cls": "button button--xl button--thick"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Clear all local data",
+        "id": "",
+        "cls": "button button--danger"
+      }
+    ],
+    "ls": {},
+    "ss": {},
+    "html": "\n  <div id=\"home-root\"><h1 class=\"title\">Shards</h1><div class=\"home-panel\"><h2 class=\"title title--heading\">Simulator</h2><p>Grow Shards and Collect Money.</p><div class=\"simulator-panel__list\"><div class=\"simulator-card\"><div class=\"simulator-card__header\"><h3 class=\"title title--heading\">Simulator §5,000</h3></div><button class=\"button\"><div class=\"button__coverage\"></div><span class=\"confirm-button__label\">Start New Simulator</span></button></div><div class=\"simulator-card simulator-card--locked\"><div class=\"simulator-card__header\"><h3 class=\"title title--heading\">Simulator §50,000</h3></div><span class=\"text--hint\">Finish Simulator §5,000 to unlock.</span><button class=\"button button--disabled\" disabled=\"\"><div class=\"button__coverage\"></div>Locked</button></div><div class=\"simulator-card simulator-card--locked\"><div class=\"simulator-card__header\"><h3 class=\"title title--heading\">Simulator §500,000</h3></div><span class=\"text--hint\">Finish Simulator §50,000 to unlock.</span><button class=\"button button--disabled\" disabled=\"\"><div class=\"button__coverage\"></div>Locked</button></div></div></div><div class=\"home-panel\"><h2 class=\"title title--heading\">Moonbase</h2><span class=\"text--name\">Coming Soon</span><p>When you've mastered the simulator, we'll let you take a crack at a real moon.</p><br><p>Your previous simulator run will be used to automate Moons</p><a href=\"/shard-game/simulator/index.html\" class=\"button button--xl button--thick\"><div class=\"button__coverage\"></div>Investigate</a></div><div class=\"home-panel home-panel--share\"><h2 class=\"title title--heading title--spaced\">Share Game</h2><img src=\"remote-qr.png\" alt=\"remote QR code\" class=\"home-panel__qr\"></div><div class=\"home-panel\"><h2 class=\"title title--heading\">Contact</h2><p>If you like the game, send me a quick email.</p><p><a href=\"mailto:chriskingwebdev@gmail.com\" class=\"text-link\">chriskingwebdev@gmail.com</a></p><p>If I get enough interest, I'll start a Discord.</p></div><div class=\"home-panel\"><h2 class=\"title title--heading\">Sandboxes</h2><p>Shards and Moons can get pretty crazy.</p><p>Play around with the settings to find your favourites.</p><a href=\"/shard-game/shape-sandbox/index.html\" class=\"button button--xl button--thick\"><div class=\"button__coverage\"></div>Shape Sandbox</a><a href=\"/shard-game/moon-sandbox/index.html\" class=\"button button--xl button--thick\"><div class=\"button__coverage\"></div>Moon Sandbox</a></div><div class=\"home-panel\"><div class=\"home-panel__toggle-row\"><h2 class=\"title title--heading\">Roadmap</h2><span class=\"home-panel__toggle-icon\">+</span></div></div><div class=\"home-panel\"><h2 class=\"title title--heading\">Dev Stuff</h2><a href=\"/shard-game/storybook/index.html\" class=\"button button--xl button--thick\"><div class=\"button__coverage\"></div>Components</a><a href=\"/shard-game/prototype.html\" class=\"button button--xl button--thick\"><div class=\"button__coverage\"></div>Prototype</a><button class=\"button button--danger\"><div class=\"button__coverage\">"
+  },
+  "logs": [
+    "[reqfail] https://fonts.googleapis.com/css2?family=Science+Gothic:wdth,wght,slnt,CNTR@50..200,100..900,-10..0,0..85&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap net::ERR_BLOCKED_BY_ORB",
+    "[error] Failed to load resource: the server responded with a status of 404 (File not found)"
+  ]
+}

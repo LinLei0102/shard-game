@@ -1,0 +1,16 @@
+import { chromium } from 'playwright-core';
+import { richState, EXE } from './state.mjs';
+const browser=await chromium.launch({headless:true,executablePath:EXE});
+const ctx=await browser.newContext({viewport:{width:1280,height:800}});
+await ctx.addInitScript((d)=>{for(const[k,v]of Object.entries(d))localStorage.setItem(k,v)}, richState());
+const p=await ctx.newPage(); p.setDefaultTimeout(5000); p.on('pageerror',e=>console.log('PAGEERR',e.message));
+await p.goto('http://127.0.0.1:8124/shard-game/',{waitUntil:'load'}); await p.waitForTimeout(700);
+const vis=()=>p.locator('body').innerText().then(t=>t.replace(/\s+/g,' ').trim());
+console.log('ZH:',(await vis()).slice(0,160));
+await p.evaluate(()=>window.__SHARDS_ZH__.setLanguage('en')); await p.waitForTimeout(300);
+console.log('EN:',(await vis()).slice(0,180),'| title',await p.title(),'| lang',await p.evaluate(()=>document.documentElement.lang));
+console.log('EN has Continue §5,000 Simulator:', (await vis()).includes('Continue §5,000 Simulator'));
+await p.evaluate(()=>window.__SHARDS_ZH__.setLanguage('zh-CN')); await p.waitForTimeout(300);
+console.log('ZH back:',(await vis()).slice(0,160),'| title',await p.title());
+console.log('ZH has 继续模拟器 §5,000:', (await vis()).includes('继续模拟器 §5,000'));
+await browser.close();

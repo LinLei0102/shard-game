@@ -1,0 +1,9 @@
+Base Disc
+Calibration
+Contaminated!
+Disc
+Fully Calibrated!
+Impurity!
+Instance
+Ring
+Status

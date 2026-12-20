@@ -1,0 +1,18 @@
+import { chromium } from 'playwright-core';
+import { EXE } from './state.mjs';
+const browser=await chromium.launch({headless:true,executablePath:EXE});
+const ctx=await browser.newContext({viewport:{width:1280,height:800}});
+const p=await ctx.newPage(); p.setDefaultTimeout(6000);
+p.on('pageerror',e=>console.log('PAGEERR',e.message));
+await p.goto('http://127.0.0.1:8124/save/',{waitUntil:'load'}); await p.waitForTimeout(400);
+await p.screenshot({path:'verify/28-save-import.png'});
+await p.locator('#import').click();
+await p.waitForURL('**/shard-game/simulator/**',{timeout:6000});
+await p.waitForTimeout(2200);
+console.log('url', p.url());
+console.log('text:', (await p.evaluate(()=>document.body.innerText.replace(/\s+/g,' ').trim())).slice(0,300));
+console.log('ls currency:', await p.evaluate(()=>localStorage.getItem('shard_currency')));
+await p.screenshot({path:'verify/29-save-imported-sim.png'});
+await p.goto('http://127.0.0.1:8124/shard-game/',{waitUntil:'load'}); await p.waitForTimeout(700);
+console.log('home:', (await p.evaluate(()=>document.body.innerText.replace(/\s+/g,' ').trim())).slice(0,350));
+await browser.close();

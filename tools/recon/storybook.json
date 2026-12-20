@@ -1,0 +1,274 @@
+{
+  "info": {
+    "url": "http://127.0.0.1:8123/shard-game/storybook/index.html",
+    "title": "Component Gallery",
+    "lang": "en",
+    "texts": [
+      "Component Gallery",
+      "Title",
+      "Default (Science Gothic)",
+      "Heading",
+      "Subheading",
+      "Condensed",
+      "Muted",
+      "Secondary (Space Mono)",
+      "Text",
+      "Label",
+      "Value",
+      "Name",
+      "Hint",
+      "Button",
+      "Default",
+      "Bordered",
+      "Disabled",
+      "Inert",
+      "Confirm / Upgrade",
+      "Delete all data",
+      "Lvl",
+      "1",
+      "§",
+      "50",
+      "Lvl",
+      "2",
+      "§",
+      "200",
+      "Lvl",
+      "3",
+      "§",
+      "500",
+      "Button (xl)",
+      "Kick",
+      "Collect",
+      "Disabled",
+      "Press Me",
+      "Level Select / Toggle",
+      "Branch Count",
+      "0",
+      "1",
+      "2",
+      "Lvl",
+      "3",
+      "§",
+      "50",
+      "Lvl",
+      "4",
+      "§",
+      "50",
+      "Auto Kick",
+      "Lvl",
+      "1",
+      "§",
+      "100",
+      "Auto Collect",
+      "ON",
+      "Slider",
+      "Branch Density",
+      "1",
+      "/",
+      "4",
+      "Lvl",
+      "3",
+      "§",
+      "75",
+      "Lvl",
+      "4",
+      "§",
+      "75",
+      "Modal",
+      "Open Modal",
+      "TextPopup",
+      "info",
+      "[click to dismiss]",
+      "✕",
+      "action",
+      "[click to dismiss]",
+      "✕",
+      "currency",
+      "[click to dismiss]",
+      "✕",
+      "currency-negative",
+      "[click to dismiss]",
+      "✕",
+      "timed",
+      "[click to dismiss]",
+      "✕",
+      "home"
+    ],
+    "buttons": [
+      {
+        "tag": "BUTTON",
+        "text": "Default",
+        "id": "",
+        "cls": "button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Bordered",
+        "id": "",
+        "cls": "button button--bordered"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Disabled",
+        "id": "",
+        "cls": "button button--disabled"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Inert",
+        "id": "",
+        "cls": "button button--inert"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Delete all data",
+        "id": "",
+        "cls": "button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 1 §50",
+        "id": "",
+        "cls": "button upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 2 §200",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 3 §500",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Kick",
+        "id": "",
+        "cls": "button button--xl"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Collect",
+        "id": "",
+        "cls": "button button--bordered button--xl"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Disabled",
+        "id": "",
+        "cls": "button button--disabled button--xl"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Press Me",
+        "id": "",
+        "cls": "button button--xl"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "0",
+        "id": "",
+        "cls": "button upgrade-button upgrade-button--narrow"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "1",
+        "id": "",
+        "cls": "button button--active upgrade-button upgrade-button--narrow"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "2",
+        "id": "",
+        "cls": "button upgrade-button upgrade-button--narrow"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 3 §50",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 4 §50",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 1 §100",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "ON",
+        "id": "",
+        "cls": "button button--active upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 3 §75",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "LVL 4 §75",
+        "id": "",
+        "cls": "button button--disabled upgrade-button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "Open Modal",
+        "id": "",
+        "cls": "button"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "✕",
+        "id": "",
+        "cls": "text-popup__close text-popup__close--top-left"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "✕",
+        "id": "",
+        "cls": "text-popup__close text-popup__close--top-left"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "✕",
+        "id": "",
+        "cls": "text-popup__close text-popup__close--top-left"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "✕",
+        "id": "",
+        "cls": "text-popup__close text-popup__close--top-left"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "✕",
+        "id": "",
+        "cls": "text-popup__close text-popup__close--top-left"
+      },
+      {
+        "tag": "A",
+        "text": "home",
+        "id": "",
+        "cls": ""
+      }
+    ],
+    "ls": {},
+    "ss": {},
+    "html": "\n  <div id=\"root\"><div class=\"storybook\"><h1 class=\"title\">Component Gallery</h1><section class=\"section\"><h2 class=\"section-title\">Title</h2><div class=\"section-row\"><div class=\"section-col\"><h1 class=\"title\">Default (Science Gothic)</h1><h2 class=\"title title--heading\">Heading</h2><h3 class=\"title title--subheading\">Subheading</h3><h1 class=\"title title--condensed\">Condensed</h1><h1 class=\"title title--muted\">Muted</h1><h1 class=\"title title--secondary\">Secondary (Space Mono)</h1></div></div></section><section class=\"section\"><h2 class=\"section-title\">Text</h2><div class=\"section-row\"><span class=\"text--label\">Label</span><span class=\"text--value\">Value</span><span class=\"text--name\">Name</span><span class=\"text--hint\">Hint</span></div></section><section class=\"section\"><h2 class=\"section-title\">Button</h2><div class=\"section-row\"><button class=\"button\"><div class=\"button__coverage\"></div>Default</button><button class=\"button button--bordered\"><div class=\"button__coverage\"></div>Bordered</button><button class=\"button button--disabled\" disabled=\"\"><div class=\"button__coverage\"></div>Disabled</button><button class=\"button button--inert\"><div class=\"button__coverage\"></div>Inert</button></div></section><section class=\"section\"><h2 class=\"section-title\">Confirm / Upgrade</h2><div class=\"section-row\"><button class=\"button\"><div class=\"button__coverage\"></div><span class=\"confirm-button__label\">Delete all data</span></button><button class=\"button upgrade-button\"><div class=\"button__coverage\"></div><span class=\"upgrade-button__level\">Lvl 1</span><span class=\"upgrade-button__price\" style=\"color: var(--green-light);\">§50</span></button><button class=\"button button--disabled upgrade-button\" disabled=\"\"><div class=\"button__coverage\"></div><span class=\"upgrade-button__level\">Lvl 2</span><span class=\"upgrade-button__price\" style=\"color: var(--grey-light);\">§200</span></button><button class=\"button button--disabled upgrade-button\" disabled=\"\"><div class=\"button__coverage\"></div><span class=\"upgrade-button__level\">Lvl 3</span><span class=\"upgrade-button__price\" style=\"color: var(--grey-light);\">§500</span></button></div></section><section class=\"section\"><h2 class=\"section-title\">Button (xl)</h2><div class=\"section-row\"><button class=\"button button--xl\"><div class=\"button__coverage\"></div>Kick</button><button class=\"button button--bordered button--xl\"><div class=\"button__coverage\"></div>Collect</button><button class=\"button button--disabled button--xl\" disabled=\"\"><div class=\"button__coverage\"></div>Disabled</button><button class=\"button button--xl\" style=\"background: linear-gradient(to right, var(--blue) 0%, var(--grey-dark) 0%);\"><div class=\"button__coverage\"></div>Press Me</button></div></section><section class=\"section\"><h2 class=\"section-title\">Level Select / Toggle</h2><div class=\"section-row\"><div class=\"section-col\" style=\"width: 300px;\"><div style=\"display: flex; flex-direction: column; margin-bottom: 16px;\"><span class=\"text--label\">Branch Count</sp"
+  },
+  "logs": [
+    "[reqfail] https://fonts.googleapis.com/css2?family=Science+Gothic:wdth,wght,slnt,CNTR@50..200,100..900,-10..0,0..85&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap net::ERR_BLOCKED_BY_ORB"
+  ]
+}

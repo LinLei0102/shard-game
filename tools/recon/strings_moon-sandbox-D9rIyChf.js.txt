@@ -1,0 +1,16 @@
+Blackness
+Complexity
+Crater Count
+Crater Depth
+Debug Overlay
+Elevation Depth
+Elevation Displacement
+Elevation Height
+High Threshold
+Lacunarity
+Low Threshold
+Octaves
+Persistence
+Rock Count
+Smoothness
+Steepness

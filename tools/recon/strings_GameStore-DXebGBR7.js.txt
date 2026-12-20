@@ -1,0 +1,63 @@
+). If you meant to render a collection of children, use an array instead.
+Adds additional grabbers to the collector ship.
+Auto Collect
+Auto Complete Kicks
+Auto Kick
+Automatically collects shards from the moon.
+Automatically kicks the shard when growth is complete.
+Bonk
+Bonk Earned
+Boost Kicks
+Branch Count
+Branch Length
+Branch Segments
+Core Complexity
+Core Height
+Core Node Size
+Core Width
+Exploded Shard Value
+Grabber Count
+Grabber Speed
+Growth Rate
+Increases how quickly the collector ship reaches top speed.
+Increases the height of the shard core.
+Increases the maximum flight speed of the collector ship.
+Increases the opacity and solidity of the hardened shard crystal.
+Increases the speed at which the grabber lowers and raises.
+Increases the speed at which the shard grows.
+Increases the width of the shard core.
+LINK
+Manual Complete Kicks
+Max Complexity
+No active SpaceEnvironment
+Objects are not valid as a React child (found: 
+Outpost
+React.Children.only expected to receive a single React element child.
+React.cloneElement(...): The argument must be a React element, but you passed 
+Shard
+Shard Density
+Shard Earned
+Shard Height
+Shard Width
+ShardDensity
+ShardHeight
+ShardWidth
+Shards Auto Collected
+Shards Manually Collected
+Ship
+Ship Acceleration
+Ship Top Speed
+Sparkle
+Sparkle Earned
+Total Shard Value
+Total Shards Collected
+Twig Angle
+Twig Count
+Twig Recursion
+Twig Rotation
+Upgrade Purchase Value
+Upgrades Purchased
+[object Object]
+act(...) is not supported in production builds of React.
+object with keys {
+setState(...): takes an object of state variables to update or a function which returns an object of state variables.

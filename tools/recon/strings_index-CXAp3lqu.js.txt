@@ -1,0 +1,297 @@
+		attribute vec3 morphNormal0;
+		attribute vec3 morphNormal1;
+		attribute vec3 morphNormal2;
+		attribute vec3 morphNormal3;
+		attribute vec3 morphTarget4;
+		attribute vec3 morphTarget5;
+		attribute vec3 morphTarget6;
+		attribute vec3 morphTarget7;
+	#ifdef USE_MORPHNORMALS
+	attribute mat4 instanceMatrix;
+	attribute vec2 uv1;
+	attribute vec2 uv2;
+	attribute vec2 uv3;
+	attribute vec3 color;
+	attribute vec3 instanceColor;
+	attribute vec3 morphTarget0;
+	attribute vec3 morphTarget1;
+	attribute vec3 morphTarget2;
+	attribute vec3 morphTarget3;
+	attribute vec4 color;
+	attribute vec4 skinIndex;
+	attribute vec4 skinWeight;
+	attribute vec4 tangent;
+ - VALIDATE_STATUS 
+ extension not supported.
+ int;
+ texture units while this GPU supports only 
+ will be ignored.
+( vec3 color ) { return 
+) to (
+.aabbQuery is not implemented in this Broadphase subclass.
+300 es
+AgX
+AmbientLight
+Anchor
+ArcCurve
+ArrowDown
+ArrowLeft
+ArrowRight
+ArrowUp
+BackgroundCubeMaterial
+BackgroundMaterial
+BatchedMesh
+Bonk
+BottomDome
+BoxGeometry
+BufferGeometry
+BufferGeometry.toJSON
+Calibrated shards are worth more.
+Calibration
+Camera
+Can not resolve #include <
+CatmullRomCurve3
+CircleGeometry
+Click or press [1] for shard details.
+Click or press [2] to target the ship.
+CockpitDome
+CollectorShip: no target outpost set for drop off
+Collisions
+Contaminated
+Contaminated!
+Control
+Core
+CubeCamera
+CubemapFromEquirect
+CubemapToCubeUV
+CubicBezierCurve
+CubicBezierCurve3
+Curve
+Curve.toJSON
+CurvePath
+Custom
+CycleController: items must not be empty
+CylinderGeometry
+Depth Texture with cube render targets is not supported
+DepthTexture format must be either THREE.DepthFormat or THREE.DepthStencilFormat
+DirectionalLight
+DodecahedronGeometry
+Don't kick too hard!
+ENVMAP_BLENDING_ADD
+ENVMAP_BLENDING_MIX
+ENVMAP_BLENDING_MULTIPLY
+ENVMAP_BLENDING_NONE
+ENVMAP_MODE_REFLECTION
+ENVMAP_MODE_REFRACTION
+ENVMAP_TYPE_CUBE
+ENVMAP_TYPE_CUBE_UV
+EllipseCurve
+EquirectangularToCubeUV
+Error creating WebGL context with your selected attributes.
+Error creating WebGL context.
+Exploded
+ExtrudeGeometry
+Following
+Grabber
+Group
+HemisphereLight
+Impurities
+InstanceLights
+InstancedMesh
+Invalid component type.
+Light
+Line
+LineBasicMaterial
+LineCurve
+LineCurve3
+LineSegments
+Linear
+LinearDisplayP3ToLinearSRGB
+LinearSRGBToLinearDisplayP3
+LinearTransferOETF
+Long press [KICK] to kick harder and calibrate Growth Platform.
+Material
+Material.toJSON
+Mesh
+MeshBasicMaterial
+MeshDepthMaterial
+MeshDistanceMaterial
+MeshPhysicalMaterial
+MeshStandardMaterial
+Node
+Object
+Object3D
+Object3D.toJSON
+Opacity
+OpenGL ES
+OptimizedCineon
+OrthographicCamera
+Path
+PerspectiveCamera
+PlaneGeometry
+Point found inside convex, but did not find penetrating face!
+PointLight
+Points
+PointsMaterial
+PolyhedronGeometry
+Press again to rotate through shards.
+QuadraticBezierCurve
+QuadraticBezierCurve3
+RectAreaLight
+Reinhard
+RopeHose
+SHADOWMAP_TYPE_BASIC
+SHADOWMAP_TYPE_PCF
+SHADOWMAP_TYPE_PCF_SOFT
+SHADOWMAP_TYPE_VSM
+SaucerBottomDome
+SaucerTopDome
+Scene
+ShaderMaterial
+Shape
+Shape does not belong to the body
+Sparkle
+SphereGeometry
+SphericalGaussianBlur
+SplineCurve
+SpotLight
+Sprite
+SpriteMaterial
+THREE.BufferAttribute: array should be a Typed Array.
+THREE.BufferAttribute: updateRange() is deprecated and will be removed in r169. Use addUpdateRange() instead.
+THREE.BufferGeometry.computeBoundingBox(): Computed min/max have NaN values. The "position" attribute is likely to have NaN values.
+THREE.BufferGeometry.computeBoundingBox(): GLBufferAttribute requires a manual bounding box. Alternatively set "mesh.frustumCulled" to "false".
+THREE.BufferGeometry.computeBoundingSphere(): Computed radius is NaN. The "position" attribute is likely to have NaN values.
+THREE.BufferGeometry.computeBoundingSphere(): GLBufferAttribute requires a manual bounding sphere. Alternatively set "mesh.frustumCulled" to "false".
+THREE.BufferGeometry.toNonIndexed(): BufferGeometry is already non-indexed.
+THREE.BufferGeometry: .computeTangents() failed. Missing required attributes (index, position, normal or uv)
+THREE.Color: Alpha component of 
+THREE.Color: Invalid hex color 
+THREE.Color: Unknown color 
+THREE.Color: Unknown color model 
+THREE.CubeCamera.updateCoordinateSystem(): Invalid coordinate system: 
+THREE.Curve: .getPoint() not implemented.
+THREE.Euler: .setFromRotationMatrix() encountered an unknown order: 
+THREE.ExtrudeGeometry: vec does not exist
+THREE.Frustum.setFromProjectionMatrix(): Invalid coordinate system: 
+THREE.ImageUtils.getDataURL: Image converted to jpg for performance reasons
+THREE.ImageUtils.sRGBToLinear(): Unsupported image type. No color space conversion applied.
+THREE.InterleavedBuffer: updateRange() is deprecated and will be removed in r169. Use addUpdateRange() instead.
+THREE.InterleavedBufferAttribute.clone(): Cloning an interleaved buffer attribute will de-interleave buffer data.
+THREE.InterleavedBufferAttribute.toJSON(): Serializing an interleaved buffer attribute will de-interleave buffer data.
+THREE.Line.computeLineDistances(): Computation only possible with non-indexed BufferGeometry.
+THREE.LineSegments.computeLineDistances(): Computation only possible with non-indexed BufferGeometry.
+THREE.Matrix4.makeOrthographic(): Invalid coordinate system: 
+THREE.Matrix4.makePerspective(): Invalid coordinate system: 
+THREE.Object3D.add: object can't be added as a child of itself.
+THREE.Object3D.add: object not an instance of THREE.Object3D.
+THREE.Quaternion: .setFromEuler() encountered an unknown order: 
+THREE.Raycaster: Unsupported camera type: 
+THREE.Sprite: "Raycaster.camera" needs to be set in order to raycast against sprites.
+THREE.Texture: Property .encoding has been replaced by .colorSpace.
+THREE.Texture: Unable to serialize Texture.
+THREE.Triangle.getUV() has been renamed to THREE.Triangle.getInterpolation().
+THREE.WebGLAttributes: The size of the buffer attribute's array buffer does not match the original size. Resizing buffer attributes is not supported.
+THREE.WebGLAttributes: Unsupported buffer data format: 
+THREE.WebGLAttributes: Usage of Float16BufferAttribute requires WebGL2.
+THREE.WebGLBufferRenderer: using THREE.InstancedBufferGeometry but hardware does not support extension ANGLE_instanced_arrays.
+THREE.WebGLCubeRenderTarget: option.encoding has been replaced by option.colorSpace.
+THREE.WebGLIndexedBufferRenderer: using THREE.InstancedBufferGeometry but hardware does not support extension ANGLE_instanced_arrays.
+THREE.WebGLInfo: Unknown draw mode:
+THREE.WebGLProgram: Program Info Log:
+THREE.WebGLProgram: Shader Error 
+THREE.WebGLProgram: Unsupported color space:
+THREE.WebGLProgram: Unsupported toneMapping:
+THREE.WebGLRenderTarget: option.encoding has been replaced by option.colorSpace.
+THREE.WebGLRenderer.copyTextureToTexture3D: can only be used with WebGL2.
+THREE.WebGLRenderer.copyTextureToTexture3D: only supports THREE.DataTexture3D and THREE.DataTexture2DArray.
+THREE.WebGLRenderer.copyTextureToTexture3D: untested support for compressed srcTexture.
+THREE.WebGLRenderer.readRenderTargetPixels: renderTarget is not THREE.WebGLRenderTarget.
+THREE.WebGLRenderer.readRenderTargetPixels: renderTarget is not in RGBA or implementation defined format.
+THREE.WebGLRenderer.readRenderTargetPixels: renderTarget is not in UnsignedByteType or implementation defined type.
+THREE.WebGLRenderer.render: camera is not an instance of THREE.Camera.
+THREE.WebGLRenderer: 
+THREE.WebGLRenderer: A WebGL context could not be created. Reason: 
+THREE.WebGLRenderer: Attempt to load unsupported compressed texture format in .setTextureCube()
+THREE.WebGLRenderer: Attempt to load unsupported compressed texture format in .uploadTexture()
+THREE.WebGLRenderer: Attempt to use non-existing WebGL internal format '
+THREE.WebGLRenderer: Can't change size while VR device is presenting.
+THREE.WebGLRenderer: Context Lost.
+THREE.WebGLRenderer: Context Restored.
+THREE.WebGLRenderer: Image in DataTexture is too big (
+THREE.WebGLRenderer: Maximum number of simultaneously usable uniforms groups reached.
+THREE.WebGLRenderer: Property .outputEncoding has been removed. Use .outputColorSpace instead.
+THREE.WebGLRenderer: Render-to-texture extension was disabled because an external texture was provided
+THREE.WebGLRenderer: Shader chunk "%s" has been deprecated. Use "%s" instead.
+THREE.WebGLRenderer: SkinnedMesh can only be used with WebGL 2. With WebGL 1 OES_texture_float and vertex textures support is required.
+THREE.WebGLRenderer: Texture has been resized from (
+THREE.WebGLRenderer: Texture is not power of two. Texture.minFilter should be set to THREE.NearestFilter or THREE.LinearFilter.
+THREE.WebGLRenderer: Texture is not power of two. Texture.wrapS and Texture.wrapT should be set to THREE.ClampToEdgeWrapping.
+THREE.WebGLRenderer: Texture marked for update but image is incomplete
+THREE.WebGLRenderer: Texture marked for update but no image data found.
+THREE.WebGLRenderer: Texture samplers can not be part of an uniforms group.
+THREE.WebGLRenderer: Unable to use RectAreaLight. Missing WebGL extensions.
+THREE.WebGLRenderer: Uniform Buffer Objects can only be used with WebGL 2.
+THREE.WebGLRenderer: Unsupported uniform value type.
+THREE.WebGLRenderer: Use UnsignedInt248Type for DepthStencilFormat DepthTexture.
+THREE.WebGLRenderer: Use UnsignedShortType or UnsignedIntType for DepthFormat DepthTexture.
+THREE.WebGLRenderer: WebGL 1 support was deprecated in r153 and will be removed in r163.
+THREE.WebGLRenderer: WebGLMultipleRenderTargets can only be used with WebGL2 or WEBGL_draw_buffers extension.
+THREE.WebGLState: Invalid blending: 
+THREE.WebGLTextures: THREE.Data3DTexture and THREE.DataArrayTexture only supported with WebGL2.
+THREE.WebGLTextures: Trying to use 
+THREE.WebGLTextures: Unsupported texture color space:
+THREE.WebGLTextures: sRGB encoded textures have to use RGBAFormat and UnsignedByteType.
+THREE.WebXRManager: Cannot change framebuffer scale while presenting.
+THREE.WebXRManager: Cannot change reference space type while presenting.
+TetrahedronGeometry
+Texture
+Texture.toJSON
+The cylinder radiusBottom cannot be negative.
+The cylinder radiusTop cannot be negative.
+The sphere radius cannot be negative.
+ToneMapping( color ); }
+TubeGeometry
+UniformsUtils: Textures of render targets cannot be cloned via cloneUniforms() or mergeUniforms().
+Unknown depthTexture format
+Value
+Volume
+WARNING: Multiple instances of Three.js being imported.
+WARNING: OrbitControls.js encountered an unknown camera type - dolly/zoom disabled.
+WARNING: OrbitControls.js encountered an unknown camera type - pan disabled.
+WARNING: OrbitControls.js encountered an unknown camera type - zoom to cursor disabled.
+WebGL
+WebGL2RenderingContext
+WebGLRenderer: Floating point depth texture requires WebGL2.
+WireframeGeometry
+XYZ
+XZY
+YXZ
+YZX
+Yes
+ZXY
+ZYX
+attribute vec2 uv;
+attribute vec3 normal;
+attribute vec3 position;
+blur direction must be either latitudinal or longitudinal!
+collisionPairs not implemented for this BroadPhase class!
+constructObject() not implemented in this Pool subclass yet!
+gl_FragColor = linearToOutputTexel( gl_FragColor );
+has no shadow.
+index is out of range: 
+layout(location = 0) out highp vec4 pc_fragColor;
+method update() not implmemented in this Constraint subclass!
+not supported, using
+precision 
+precision mediump sampler2DArray;
+renderTarget.depthTexture must be an instance of THREE.DepthTexture
+target.depthTexture not supported in Cube render targets
+uniform bool isOrthographic;
+uniform mat3 normalMatrix;
+uniform mat4 modelMatrix;
+uniform mat4 modelViewMatrix;
+uniform mat4 projectionMatrix;
+uniform mat4 viewMatrix;
+uniform vec3 cameraPosition;
+vec3 

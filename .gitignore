@@ -1,0 +1,9 @@
+# 依赖与本地临时产物（不纳入仓库）
+tools/node_modules/
+.workbuddy/
+.deploy-gh-pages/
+*.log
+
+# Playwright 临时目录
+tools/test-results/
+tools/playwright-report/

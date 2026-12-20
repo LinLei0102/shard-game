@@ -1,0 +1,6 @@
+Dismiss
+Lvl 
+OFF
+ON
+[click to dismiss]
+upgrade-button upgrade-button--narrow

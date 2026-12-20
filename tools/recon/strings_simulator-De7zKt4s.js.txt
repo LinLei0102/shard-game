@@ -1,0 +1,64 @@
+ Flight Paths
+ Heightfield
+ Reached
+ Reset Button
+% calibration required for auto-kick
+AUTO-COLLECT
+AUTO-KICK
+Acceleration
+Actual / min (last 3 deliveries)
+Actual / min (last 3 shards)
+Add Currency
+Automation
+Awake Bodies
+BOOST
+Back to Home
+Bonks
+COLLECT
+Cal.
+Calibration
+Clear all currency
+Clear all data
+Clear all upgrades
+Clear calibration
+Clear onboarding
+Clear user stats
+Contamination
+Currency
+Debug
+Delete current simulator
+Delivered / min
+Duration
+ENABLED
+Enable Auto-Collect
+Enable Auto-Kick
+Grabber Count
+Grabber Speed
+Hide
+KICK
+Level
+On Surface
+Projected / min
+Reset
+Settings
+Shard
+Shard 
+Shard Calibration
+Shard Current Value
+Shard Max Value
+Shard Min Value
+ShardDensity
+ShardHeight
+ShardWidth
+Shards
+Shards on Moon
+Show
+Simulator Complete
+Simulator Settings
+Simulator Stats
+Sparkles
+Top Speed
+User Stats
+calc(-1 * var(--space-md))
+collect-panel action-panel
+kick-panel action-panel

@@ -1,0 +1,35 @@
+Auto Collect
+Auto Kick
+Bordered
+Branch Count
+Branch Density
+Button
+Button (xl)
+Collect
+Component Gallery
+Condensed
+Confirm / Upgrade
+Default
+Default (Science Gothic)
+Delete all data
+Disabled
+Example Modal
+Heading
+Hint
+Inert
+Kick
+Label
+Level Select / Toggle
+Modal
+Modal content goes here.
+Muted
+Name
+Open Modal
+Press Me
+Secondary (Space Mono)
+Slider
+Subheading
+Text
+TextPopup
+Title
+Value

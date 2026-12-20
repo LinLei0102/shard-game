@@ -1,0 +1,70 @@
+{
+  "info": {
+    "url": "http://127.0.0.1:8123/shard-game/moon-sandbox/index.html",
+    "title": "Moon Sandbox",
+    "lang": "en",
+    "texts": [
+      "Seed: 1 (G to generate)",
+      "Open seed in new tab",
+      "home",
+      "Moon Properties",
+      "▶",
+      "Debug Overlay",
+      "1.0",
+      "Steepness",
+      "1.0",
+      "Complexity",
+      "4.0",
+      "Octaves",
+      "1.0",
+      "Persistence",
+      "0.5",
+      "Lacunarity",
+      "2.0",
+      "Crater Count",
+      "8.0",
+      "Crater Depth",
+      "8.0",
+      "Rock Count",
+      "16.0",
+      "Elevation Displacement",
+      "4.0",
+      "Blackness",
+      "0.0",
+      "Low Threshold",
+      "0.0",
+      "High Threshold",
+      "1.0",
+      "Smoothness",
+      "0.0",
+      "Elevation Depth",
+      "4.0",
+      "Elevation Height",
+      "4.0"
+    ],
+    "buttons": [
+      {
+        "tag": "A",
+        "text": "Open seed in new tab",
+        "id": "seed-link",
+        "cls": ""
+      },
+      {
+        "tag": "A",
+        "text": "home",
+        "id": "",
+        "cls": "home-link"
+      },
+      {
+        "tag": "BUTTON",
+        "text": "▶",
+        "id": "",
+        "cls": "toggle-btn"
+      }
+    ],
+    "ls": {},
+    "ss": {},
+    "html": "\n  <canvas id=\"game\" data-engine=\"three.js r160\" width=\"1440\" height=\"900\" style=\"width: 1440px; height: 900px; touch-action: none;\"></canvas>\n  <div id=\"seed-info\">\n    <div id=\"seed-value\">Seed: 1 (G to generate)</div>\n    <a id=\"seed-link\" href=\"http://127.0.0.1:8123/shard-game/moon-sandbox/index.html?seed=1\" target=\"_blank\" rel=\"noopener\">Open seed in new tab</a>\n  </div>\n\n\n\n  <a href=\"/shard-game/\" class=\"home-link\">home</a>\n\n\n<div id=\"properties-panel\" class=\"properties-panel\"><div class=\"panel-header\">\n    <h3>Moon Properties</h3>\n    <button class=\"toggle-btn\">▶</button>\n  </div><div class=\"panel-content\" style=\"display: none;\"><div class=\"property-control\">\n      <label for=\"showDebugOverlay\">Debug Overlay</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"showDebugOverlay\" min=\"0\" max=\"1\" value=\"1\" step=\"1\" data-prop-name=\"showDebugOverlay\" style=\"\">\n        <span class=\"value-display\" id=\"showDebugOverlay-value\">1.0</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"steepness\">Steepness</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"steepness\" min=\"0\" max=\"6\" value=\"1\" step=\"1\" data-prop-name=\"steepness\" style=\"\">\n        <span class=\"value-display\" id=\"steepness-value\">1.0</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"complexity\">Complexity</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"complexity\" min=\"0\" max=\"6\" value=\"3\" step=\"1\" data-prop-name=\"complexity\" style=\"\">\n        <span class=\"value-display\" id=\"complexity-value\">4.0</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"octaves\">Octaves</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"octaves\" min=\"0\" max=\"8\" value=\"1\" step=\"1\" data-prop-name=\"octaves\" style=\"\">\n        <span class=\"value-display\" id=\"octaves-value\">1.0</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"persistence\">Persistence</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"persistence\" min=\"0\" max=\"8\" value=\"3\" step=\"1\" data-prop-name=\"persistence\" style=\"\">\n        <span class=\"value-display\" id=\"persistence-value\">0.5</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"lacunarity\">Lacunarity</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"lacunarity\" min=\"0\" max=\"5\" value=\"2\" step=\"1\" data-prop-name=\"lacunarity\" style=\"\">\n        <span class=\"value-display\" id=\"lacunarity-value\">2.0</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"craterCount\">Crater Count</label>\n      <div class=\"slider-container\">\n        <input type=\"range\" id=\"craterCount\" min=\"0\" max=\"5\" value=\"2\" step=\"1\" data-prop-name=\"craterCount\" style=\"\">\n        <span class=\"value-display\" id=\"craterCount-value\">8.0</span>\n      </div>\n    </div><div class=\"property-control\">\n      <label for=\"craterD"
+  },
+  "logs": []
+}

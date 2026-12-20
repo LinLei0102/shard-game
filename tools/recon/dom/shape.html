@@ -1,0 +1,159 @@
+<body>
+  <canvas id="game" data-engine="three.js r160" width="1280" height="800" style="width: 1280px; height: 800px; touch-action: none;"></canvas>
+  <button id="refresh">refresh</button>
+  <div id="shard-stats">
+    <div id="shard-volume">Core Volume: 13.61
+Node Volume: 0.00
+Branch Volume: 0.00
+Total Volume: 13.61
+Core Scale Y: 1.000</div>
+    <div id="shard-complexity">Core Complexity: 0 | Branch Complexity: 0 | Intersections: 0</div>
+  </div>
+
+
+
+  <a href="/shard-game/" class="home-link">home</a>
+
+
+<div id="properties-panel" class="properties-panel"><div class="panel-header">
+    <h3>Shard Properties</h3>
+    <button class="toggle-btn">▶</button>
+  </div><div class="panel-content" style="display: none;"><div class="property-control">
+      <label for="coreWidth">Core Width</label>
+      <div class="slider-container">
+        <input type="range" id="coreWidth" min="0" max="10" value="0" step="1" data-prop-name="coreWidth">
+        <span class="value-display" id="coreWidth-value">1.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="coreHeight">Core Height</label>
+      <div class="slider-container">
+        <input type="range" id="coreHeight" min="0" max="10" value="0" step="1" data-prop-name="coreHeight">
+        <span class="value-display" id="coreHeight-value">5.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="coreComplexity">Core Complexity</label>
+      <div class="slider-container">
+        <input type="range" id="coreComplexity" min="0" max="10" value="0" step="1" data-prop-name="coreComplexity">
+        <span class="value-display" id="coreComplexity-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="coreNodeSize">Core Node Size</label>
+      <div class="slider-container">
+        <input type="range" id="coreNodeSize" min="0" max="5" value="0" step="1" data-prop-name="coreNodeSize">
+        <span class="value-display" id="coreNodeSize-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="branchCount">Branch Count</label>
+      <div class="slider-container">
+        <input type="range" id="branchCount" min="0" max="10" value="0" step="1" data-prop-name="branchCount">
+        <span class="value-display" id="branchCount-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="branchSegments">Branch Segments</label>
+      <div class="slider-container">
+        <input type="range" id="branchSegments" min="0" max="5" value="0" step="1" data-prop-name="branchSegments">
+        <span class="value-display" id="branchSegments-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="branchLength">Branch Length</label>
+      <div class="slider-container">
+        <input type="range" id="branchLength" min="0" max="9" value="0" step="1" data-prop-name="branchLength">
+        <span class="value-display" id="branchLength-value">1.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="twigCount">Twig Count</label>
+      <div class="slider-container">
+        <input type="range" id="twigCount" min="0" max="5" value="0" step="1" data-prop-name="twigCount">
+        <span class="value-display" id="twigCount-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="twigAngle">Twig Angle</label>
+      <div class="slider-container">
+        <input type="range" id="twigAngle" min="0" max="9" value="0" step="1" data-prop-name="twigAngle">
+        <span class="value-display" id="twigAngle-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="twigRotation">Twig Rotation</label>
+      <div class="slider-container">
+        <input type="range" id="twigRotation" min="0" max="12" value="0" step="1" data-prop-name="twigRotation">
+        <span class="value-display" id="twigRotation-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="twigRecursion">Twig Recursion</label>
+      <div class="slider-container">
+        <input type="range" id="twigRecursion" min="0" max="5" value="0" step="1" data-prop-name="twigRecursion">
+        <span class="value-display" id="twigRecursion-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+      <label for="maxComplexity">Max Complexity</label>
+      <div class="slider-container">
+        <input type="range" id="maxComplexity" min="0" max="10" value="0" step="1" data-prop-name="maxComplexity">
+        <span class="value-display" id="maxComplexity-value">0.0</span>
+      </div>
+    </div><div class="property-control">
+          <label for="density">Density</label>
+          <div class="slider-container">
+            <input type="range" id="density" min="0" max="1" step="0.01" value="0.6">
+            <span class="value-display" id="density-value">0.60</span>
+          </div>
+        </div><div class="property-control">
+          <label for="ripple-amp">Ripple Amplitude (1 - cal)</label>
+          <div class="slider-container">
+            <input type="range" id="ripple-amp" min="0" max="2" step="0.01" value="0">
+            <span class="value-display" id="ripple-amp-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="ripple-bumps">Ripple Bumps</label>
+          <div class="slider-container">
+            <input type="range" id="ripple-bumps" min="0" max="20" step="1" value="0">
+            <span class="value-display" id="ripple-bumps-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="ripple-angle">Ripple Angle</label>
+          <div class="slider-container">
+            <input type="range" id="ripple-angle" min="0" max="1" step="0.01" value="0">
+            <span class="value-display" id="ripple-angle-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="ripple-jitter">Ripple Jitter</label>
+          <div class="slider-container">
+            <input type="range" id="ripple-jitter" min="0" max="1" step="0.01" value="0">
+            <span class="value-display" id="ripple-jitter-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="ribbon-twist">Ribbon Twist</label>
+          <div class="slider-container">
+            <input type="range" id="ribbon-twist" min="0" max="3" step="0.01" value="0">
+            <span class="value-display" id="ribbon-twist-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="ribbon-wave">Ribbon Wave</label>
+          <div class="slider-container">
+            <input type="range" id="ribbon-wave" min="0" max="0.5" step="0.01" value="0">
+            <span class="value-display" id="ribbon-wave-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="lanes-strength">Lanes Strength</label>
+          <div class="slider-container">
+            <input type="range" id="lanes-strength" min="0" max="1" step="0.01" value="0">
+            <span class="value-display" id="lanes-strength-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="lanes-count">Lanes Count</label>
+          <div class="slider-container">
+            <input type="range" id="lanes-count" min="2" max="32" step="1" value="0">
+            <span class="value-display" id="lanes-count-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="lanes-wiggle">Lanes Wiggle</label>
+          <div class="slider-container">
+            <input type="range" id="lanes-wiggle" min="0" max="1" step="0.01" value="0">
+            <span class="value-display" id="lanes-wiggle-value">0.00</span>
+          </div>
+        </div><div class="property-control">
+          <label for="lanes-blur">Lanes Blur</label>
+          <div class="slider-container">
+            <input type="range" id="lanes-blur" min="0" max="1" step="0.01" value="0">
+            <span class="value-display" id="lanes-blur-value">0.00</span>
+          </div>
+        </div></div></div></body>
