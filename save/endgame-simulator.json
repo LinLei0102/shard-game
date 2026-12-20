@@ -1,0 +1,22 @@
+{
+  "format": "weird-shards-save-v1",
+  "game": "Weird Shards / 怪奇碎晶",
+  "source": "https://chriskingwebdev.gitlab.io/shard-game/",
+  "createdAt": "2026-12-20T13:40:00+08:00",
+  "description": "残局测试存档：货币 §9,876,543.21 / ¤4,321 / ß876；全部升级满级（4 个生长平台、5 艘飞船、3 个前哨站）；自动踢击与自动收集已解锁；已完成 2 次模拟器（§5,000 与 §50,000）；当前模拟器进行中（目标 §5,000，已积累 §3,457）。",
+  "note": "导入页会把进行中的模拟器开始时间改为导入时刻前 20 秒、会话时间戳改为当前时间，避免计时异常。",
+  "localStorage": {
+    "shard_currency": "{\"shard\":9876543.21,\"sparkle\":4321,\"bonk\":876}",
+    "shard_upgrades": "{\"globals\":{\"autoKick\":{\"unlocked\":1,\"active\":0},\"autoCollect\":{\"unlocked\":1,\"active\":0}},\"growthPlatforms\":[{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}},{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}},{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}},{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}}],\"ships\":[{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}}],\"outposts\":[{},{},{}]}",
+    "shard_calibration": "{\"ShardWidth\":[100,100,100,100,100,100,100,100,100,100,100],\"ShardHeight\":[100,100,100,100,100,100,100,100,100,100,100],\"ShardDensity\":[100,100,100,100,100,100,100,100,100,100,100]}",
+    "shard_stats": "{\"boostKicks\":12,\"manualKicks\":345,\"autoKicks\":67,\"manualCollections\":89,\"autoCollections\":120,\"totalShardsCollected\":56,\"totalShardValue\":12345.67,\"upgradesPurchased\":99,\"upgradePurchaseValue\":543210,\"shardEarned\":3456.78,\"sparkleEarned\":4321,\"bonkEarned\":876,\"explodedShardValue\":12.5}",
+    "shard_session": "{\"timestamp\":1797745200000}",
+    "shard_onboarding": "[\"show-power-bar\",\"first-manual-kick\",\"first-outpost-visit\",\"show-currency-bar\",\"first-collect-button-click\"]",
+    "shard_onboarding-stats": "{\"didClickKick\":true,\"didManualCollection\":true,\"didShardEntityButtonClick\":true,\"didShipEntityButtonClick\":true,\"didFirstOutpostVisit\":true}",
+    "shard_ui-visibility": "[\"power-bar\",\"collect-button\",\"entity-button-shard\",\"currency-bar\",\"entity-button-ship\",\"entity-button-outpost\"]",
+    "shard_persistent-popups": "[]",
+    "shard_simulator": "{\"active\":{\"size\":5000,\"startedAt\":1797745200000},\"finished\":[{\"size\":50000,\"startedAt\":1797736400000,\"finishedAt\":1797742800000,\"finalCurrencies\":{\"shard\":120000,\"sparkle\":33,\"bonk\":44}},{\"size\":5000,\"startedAt\":1797732800000,\"finishedAt\":1797733520000,\"finalCurrencies\":{\"shard\":5000,\"sparkle\":5,\"bonk\":2}}]}",
+    "shard_rates": "{}",
+    "shard_settings": "{\"showResetButton\":true,\"selectedEntityPanel\":\"Shard\",\"selectedShardIndex\":0,\"selectedShipIndex\":0,\"selectedOutpostIndex\":0}"
+  }
+}

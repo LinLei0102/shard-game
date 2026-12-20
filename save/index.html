@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>导入残局存档 · 怪奇碎晶</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #0a0a0f; color: #ddd; font-family: "Science Gothic", "Microsoft YaHei", "PingFang SC", sans-serif; }
+    .card { width: min(560px, calc(100vw - 32px)); background: #141419; border: 1px solid #2c2c34; border-radius: 10px; padding: 26px 28px; box-sizing: border-box; }
+    h1 { margin: 0 0 6px; font-size: 24px; color: #fff; }
+    .sub { color: #8b8b95; font-size: 13px; margin-bottom: 18px; }
+    ul { margin: 0 0 18px; padding-left: 20px; line-height: 1.8; font-size: 14px; }
+    .note { font-size: 12px; color: #8b8b95; line-height: 1.6; margin-bottom: 18px; }
+    .row { display: flex; gap: 10px; flex-wrap: wrap; }
+    button, a.btn { flex: 1 1 180px; padding: 11px 14px; border-radius: 6px; border: 1px solid #3a3a44; background: #202027; color: #eee; font: inherit; font-size: 14px; cursor: pointer; text-align: center; text-decoration: none; }
+    button.primary { background: #1f6f43; border-color: #3fbf75; color: #fff; }
+    button:hover, a.btn:hover { filter: brightness(1.15); }
+    #status { margin-top: 14px; font-size: 13px; color: #9bd6b3; min-height: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>导入残局存档</h1>
+    <div class="sub">怪奇碎晶 · 汉化版测试存档</div>
+    <ul>
+      <li>货币：§9,876,543.21 / ¤4,321 / ß876</li>
+      <li>升级：全部满级（4 个生长平台、5 艘飞船、3 个前哨站）</li>
+      <li>进度：已完成 §5,000、§50,000 两次模拟器；当前正在 §5,000 模拟器中</li>
+      <li>已解锁：自动踢击、自动收集，新手引导已完成</li>
+    </ul>
+    <div class="note">导入只会覆盖本游戏（<code>shard_*</code>）的本地存档键，不会改动界面语言设置；随后会跳转到模拟器页面。</div>
+    <div class="row">
+      <button class="primary" id="import">导入存档并进入模拟器</button>
+      <a class="btn" href="/shard-game/">返回主页</a>
+    </div>
+    <div id="status"></div>
+  </div>
+  <script>
+    var SAVE = {"shard_currency":"{\"shard\":9876543.21,\"sparkle\":4321,\"bonk\":876}","shard_upgrades":"{\"globals\":{\"autoKick\":{\"unlocked\":1,\"active\":0},\"autoCollect\":{\"unlocked\":1,\"active\":0}},\"growthPlatforms\":[{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}},{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}},{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}},{\"shardWidth\":{\"unlocked\":10,\"active\":10},\"shardHeight\":{\"unlocked\":10,\"active\":10},\"shardGrowthRate\":{\"unlocked\":10,\"active\":10},\"shardDensity\":{\"unlocked\":10,\"active\":10}}],\"ships\":[{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}},{\"grabberSpeed\":{\"unlocked\":6,\"active\":6},\"shipTopSpeed\":{\"unlocked\":7,\"active\":7},\"shipAcceleration\":{\"unlocked\":7,\"active\":7},\"grabberCount\":{\"unlocked\":2,\"active\":2}}],\"outposts\":[{},{},{}]}","shard_calibration":"{\"ShardWidth\":[100,100,100,100,100,100,100,100,100,100,100],\"ShardHeight\":[100,100,100,100,100,100,100,100,100,100,100],\"ShardDensity\":[100,100,100,100,100,100,100,100,100,100,100]}","shard_stats":"{\"boostKicks\":12,\"manualKicks\":345,\"autoKicks\":67,\"manualCollections\":89,\"autoCollections\":120,\"totalShardsCollected\":56,\"totalShardValue\":12345.67,\"upgradesPurchased\":99,\"upgradePurchaseValue\":543210,\"shardEarned\":3456.78,\"sparkleEarned\":4321,\"bonkEarned\":876,\"explodedShardValue\":12.5}","shard_session":"{\"timestamp\":1797745200000}","shard_onboarding":"[\"show-power-bar\",\"first-manual-kick\",\"first-outpost-visit\",\"show-currency-bar\",\"first-collect-button-click\"]","shard_onboarding-stats":"{\"didClickKick\":true,\"didManualCollection\":true,\"didShardEntityButtonClick\":true,\"didShipEntityButtonClick\":true,\"didFirstOutpostVisit\":true}","shard_ui-visibility":"[\"power-bar\",\"collect-button\",\"entity-button-shard\",\"currency-bar\",\"entity-button-ship\",\"entity-button-outpost\"]","shard_persistent-popups":"[]","shard_simulator":"{\"active\":{\"size\":5000,\"startedAt\":1797745200000},\"finished\":[{\"size\":50000,\"startedAt\":1797736400000,\"finishedAt\":1797742800000,\"finalCurrencies\":{\"shard\":120000,\"sparkle\":33,\"bonk\":44}},{\"size\":5000,\"startedAt\":1797732800000,\"finishedAt\":1797733520000,\"finalCurrencies\":{\"shard\":5000,\"sparkle\":5,\"bonk\":2}}]}","shard_rates":"{}","shard_settings":"{\"showResetButton\":true,\"selectedEntityPanel\":\"Shard\",\"selectedShardIndex\":0,\"selectedShipIndex\":0,\"selectedOutpostIndex\":0}"};
+    document.getElementById('import').addEventListener('click', function () {
+      try {
+        var now = Date.now();
+        var data = Object.assign({}, SAVE);
+        try {
+          var sim = JSON.parse(data.shard_simulator || '{}');
+          if (sim.active) {
+            sim.active.startedAt = now - 20000;
+            if (typeof sim.active.size !== 'number') sim.active.size = 5000;
+          }
+          data.shard_simulator = JSON.stringify(sim);
+          data.shard_session = JSON.stringify({ timestamp: now - 5000 });
+        } catch (e) {}
+        Object.keys(data).forEach(function (k) {
+          if (k.indexOf('shard_') === 0) localStorage.setItem(k, data[k]);
+        });
+        document.getElementById('status').textContent = '导入成功，正在进入模拟器…';
+        window.location.href = '/shard-game/simulator/';
+      } catch (e) {
+        document.getElementById('status').textContent = '导入失败：' + e.message;
+      }
+    });
+  </script>
+</body>
+</html>
